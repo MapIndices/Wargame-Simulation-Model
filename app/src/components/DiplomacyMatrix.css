@@ -1,0 +1,131 @@
+.diplo-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #f8fafc;
+  padding: 11px;
+  margin-top: 8px;
+}
+
+.diplo-card__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+
+.diplo-card__head h4 {
+  margin: 0;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.diplo-card__hint {
+  font-size: 10.5px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.diplo-card__empty,
+.diplo-card__note {
+  margin: 7px 0 0;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #64748b;
+}
+
+.diplo-scroll {
+  overflow-x: auto;
+}
+
+.diplo-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.diplo-table th,
+.diplo-table td {
+  padding: 5px 4px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.diplo-table__corner {
+  text-align: left !important;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.diplo-base-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 78px;
+}
+
+.diplo-base-head--row {
+  justify-content: flex-start;
+  max-width: 92px;
+}
+
+.diplo-base-dot {
+  width: 7.5px;
+  height: 7.5px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.diplo-base-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.diplo-chip {
+  appearance: none;
+  border-radius: 7px;
+  padding: 4px 8px;
+  font-size: 10.5px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.diplo-chip:hover:not(:disabled) {
+  filter: brightness(0.96);
+}
+
+.diplo-chip:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.diplo-chip--self {
+  display: inline-block;
+  background: #e2e8f0;
+  color: #64748b;
+  cursor: default;
+}
+
+.diplo-chip--friendly {
+  background: #d1fae5;
+  border-color: #6ee7b7;
+  color: #065f46;
+}
+
+.diplo-chip--hostile {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #991b1b;
+}
+
+.diplo-chip.is-asymmetric {
+  box-shadow: inset 0 0 0 1.5px #d97706;
+}

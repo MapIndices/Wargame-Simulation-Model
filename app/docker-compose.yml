@@ -1,0 +1,13 @@
+services:
+  geoserver:
+    image: docker.osgeo.org/geoserver:2.26.0
+    container_name: tactical-geoserver
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      GEOSERVER_ADMIN_USER: ${GEOSERVER_ADMIN_USER:-admin}
+      GEOSERVER_ADMIN_PASSWORD: ${GEOSERVER_ADMIN_PASSWORD:-geoserver}
+      CORS_ENABLED: "true"
+    volumes:
+      - ./geoserver/data:/opt/geoserver_data/user_data
+    restart: unless-stopped
